@@ -1,0 +1,2 @@
+KnowMyParts GPT is an intelligent AI assistant designed to help vehicle owners, mechanics, and auto parts professionals know and find the correct parts for their vehicles and also the prices. The system uses advanced artificial intelligence to understand natural language queries and provide accurate, helpful information about auto parts compatibility and specifications content. 
+This was developed to create a specialized assistant that could help users find correct auto parts for their vehicles, bridging the gap between general-purpose AI and domain-specific expertise.
